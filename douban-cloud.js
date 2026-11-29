@@ -13,7 +13,7 @@ var rule = {
     quickSearch: 1,
     filterable: 0,
     pagecount: {
-        "movie_hot_recent": 8,
+        "movie_hot_recent": 9,
         "tv_hot_popular": 11,
         "tv_animation_hot": 11,
         "movie_top250": 13,
