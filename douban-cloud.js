@@ -22,7 +22,7 @@ var rule = {
         "tv_chinese_top": 49,
         "tv_american_top": 40,
         "tv_korean_top": 28,
-        "show_top": 24,
+        "show_top": 25,
         "anime_top": 30,
         "movie_anime_top": 24,
         "documentary_top": 30,
