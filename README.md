@@ -28,7 +28,7 @@ https://tv.crossborderhelper.top/douban.json
 
 ## 本次打包
 
-- 打包时间：2026-12-10 12:26
+- 打包时间：2026-12-11 11:59
 - 站点数：203（已排除含登录凭据的站点：┃哔哩┃影视（key 哔哩弹幕，人工列入排除名单））
 - 直播分组：8 组
-- douban.js：480,301 字节，sha256 FE73AABC5262339F6566C9559ABE67D82B1AC78BB659A8D7F9362B4D59050522
+- douban.js：474,617 字节，sha256 2B3C7A27707B792C37E27A68CC0365F73FC1F6FB959D8D93881615627CDFB9E8
