@@ -14,11 +14,11 @@ var rule = {
     filterable: 0,
     pagecount: {
         "movie_hot_recent": 9,
-        "tv_hot_popular": 11,
+        "tv_hot_popular": 12,
         "tv_animation_hot": 11,
         "movie_top250": 13,
         "movie_american_top": 40,
-        "movie_chinese_top": 52,
+        "movie_chinese_top": 53,
         "tv_chinese_top": 50,
         "tv_american_top": 40,
         "tv_korean_top": 28,
