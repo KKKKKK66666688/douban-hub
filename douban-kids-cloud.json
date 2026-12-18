@@ -5,10 +5,10 @@
   "sites": [
     {
       "key": "douban_kids_cloud",
-      "name": "豆瓣┃儿童(云端专属) · 12-17 12:02 更新",
+      "name": "豆瓣┃儿童(云端专属) · 12-18 12:11 更新",
       "type": 3,
       "api": "https://tv.crossborderhelper.top/drpy2.min.js",
-      "ext": "https://tv.crossborderhelper.top/douban-kids.js?v=202612171202",
+      "ext": "https://tv.crossborderhelper.top/douban-kids.js?v=202612181211",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
