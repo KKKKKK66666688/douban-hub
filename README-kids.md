@@ -44,7 +44,7 @@ https://tv.crossborderhelper.top/douban-kids.json
 
 ## 本次打包
 
-- 打包时间：2026-12-19 14:45
+- 打包时间：2026-12-20 12:31
 - 站点数：5（key douban_kids + 少儿教育/小学课堂/初中课堂/高中教育）
 - 直播分组：8 组
-- douban-kids.js：580,894 字节，sha256 15884C1E6164A5E4D173E8FECEC6430EDF09667DFE090A156D636C8FE0B3B7B2
+- douban-kids.js：576,230 字节，sha256 4A9231FE5152878390DD047F6BBA27095F2964B929C66618D233F81A998A803C
