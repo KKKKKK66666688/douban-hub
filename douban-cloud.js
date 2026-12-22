@@ -24,9 +24,9 @@ var rule = {
         "tv_korean_top": 28,
         "show_top": 25,
         "anime_top": 30,
-        "movie_anime_top": 24,
+        "movie_anime_top": 25,
         "documentary_top": 30,
-        "interview": 8,
+        "interview": 7,
         "discover": 330
     },
     headers: {
